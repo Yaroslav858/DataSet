@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "total_datasets": 10,
+    "last_updated": "2025-11-18 14:21:17",
+    "description": "Collection of working dataset links for neural network training"
+  },
+  "categories": {
+    "image_classification": [
+      "CIFAR-10",
+      "Fashion-MNIST",
+      "PyTorch Vision Datasets"
+    ],
+    "object_detection": [
+      "COCO Dataset",
+      "Google's Open Images"
+    ],
+    "text_classification": [
+      "IMDB Movie Reviews"
+    ],
+    "audio_speech": [],
+    "vqa": [
+      "VisualQA"
+    ],
+    "various": [
+      "Hugging Face Datasets",
+      "TensorFlow Datasets",
+      "UCI Machine Learning Repository"
+    ]
+  },
+  "datasets": [
+    {
+      "name": "CIFAR-10",
+      "url": "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz",
+      "description": "60,000 32x32 color images in 10 classes",
+      "type": "image_classification",
+      "size": "163 MB",
+      "format": "Python pickle files",
+      "license": "MIT",
+      "sample_links": [
+        "https://www.cs.toronto.edu/~kriz/cifar.html"
+      ],
+      "last_verified": "2025-11-18 14:20:16"
+    },
+    {
+      "name": "COCO Dataset",
+      "url": "https://cocodataset.org/#home",
+      "description": "Common Objects in Context - object detection, segmentation",
+      "type": "object_detection",
+      "size": "25 GB+",
+      "format": "JSON/Images",
+      "license": "Creative Commons Attribution 4.0",
+      "sample_links": [
+        "http://images.cocodataset.org/zips/train2017.zip"
+      ],
+      "last_verified": "2025-11-18 14:20:16"
+    },
+    {
+      "name": "Fashion-MNIST",
+      "url": "https://github.com/zalandoresearch/fashion-mnist",
+      "description": "70,000 fashion product images (28x28 grayscale)",
+      "type": "image_classification",
+      "size": "~60 MB",
+      "format": "CSV/IDX",
+      "license": "MIT",
+      "sample_links": [
+        "https://github.com/zalandoresearch/fashion-mnist/raw/master/data/fashion/train-images-idx3-ubyte.gz"
+      ],
+      "last_verified": "2025-11-18 14:20:17"
+    },
+    {
+      "name": "Google's Open Images",
+      "url": "https://storage.googleapis.com/openimages/web/index.html",
+      "description": "9 million images with bounding boxes",
+      "type": "object_detection",
+      "size": "500 GB+",
+      "format": "CSV/Images",
+      "license": "Creative Commons Attribution 2.0",
+      "sample_links": [
+        "https://storage.googleapis.com/openimages/2018_04/train/train-images-boxable-with-rotation.csv"
+      ],
+      "last_verified": "2025-11-18 14:20:17"
+    },
+    {
+      "name": "Hugging Face Datasets",
+      "url": "https://huggingface.co/datasets",
+      "description": "10,000+ datasets for NLP and other tasks",
+      "type": "various",
+      "size": "Various",
+      "format": "Various",
+      "license": "Various",
+      "sample_links": [
+        "https://huggingface.co/datasets/glue"
+      ],
+      "last_verified": "2025-11-18 14:20:19"
+    },
+    {
+      "name": "IMDB Movie Reviews",
+      "url": "https://ai.stanford.edu/~amaas/data/sentiment/",
+      "description": "50,000 movie reviews for sentiment analysis",
+      "type": "text_classification",
+      "size": "80 MB",
+      "format": "Text files",
+      "license": "Academic use",
+      "sample_links": [
+        "https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz"
+      ],
+      "last_verified": "2025-11-18 14:20:17"
+    },
+    {
+      "name": "PyTorch Vision Datasets",
+      "url": "https://pytorch.org/vision/stable/datasets.html",
+      "description": "Built-in datasets for computer vision",
+      "type": "image_classification",
+      "size": "Various",
+      "format": "Various",
+      "license": "Various",
+      "last_verified": "2025-11-18 14:20:19"
+    },
+    {
+      "name": "TensorFlow Datasets",
+      "url": "https://www.tensorflow.org/datasets",
+      "description": "Collection of ready-to-use datasets",
+      "type": "various",
+      "size": "Various",
+      "format": "TFRecord",
+      "license": "Various",
+      "last_verified": "2025-11-18 14:20:18"
+    },
+    {
+      "name": "UCI Machine Learning Repository",
+      "url": "https://archive.ics.uci.edu/ml/index.php",
+      "description": "500+ datasets for machine learning",
+      "type": "various",
+      "size": "Various",
+      "format": "Various",
+      "license": "Various",
+      "last_verified": "2025-11-18 14:20:21"
+    },
+    {
+      "name": "VisualQA",
+      "url": "https://visualqa.org/",
+      "description": "Visual Question Answering dataset",
+      "type": "vqa",
+      "size": "25 GB",
+      "format": "JSON/Images",
+      "license": "Creative Commons Attribution 4.0",
+      "last_verified": "2025-11-18 14:20:19"
+    }
+  ]
+}
